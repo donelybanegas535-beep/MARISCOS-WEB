@@ -96,7 +96,7 @@ id: 7,
  precio: 25,
  foto: "img/ceviches.jpg",
  posicion: "center",
- emoji: "FOTO",
+ emoji: "cuñado",
  descripcion: "Ideal para pasar tiempo con la familia.",
  etiqueta: ""
 },
